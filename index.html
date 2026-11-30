@@ -1,574 +1,296 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible"  content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Uchenna Chris</title>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10151d">
+  <meta name="description" content="Uchenna Christopher — Cybersecurity professional, ethical hacking practitioner, network security specialist and cybersecurity tutor.">
+  <title>Uchenna Christopher | Cybersecurity Professional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!--Header  -->
-<header class="active">
-    <a href="#" class="logo">Uchesmartz</a>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
 
-    <i class='bx bx-menu' id="menu-icon"></i>
-
-    <nav>
-        <a href="#" class="active">Home</a>
-        <a href="#">Service</a>
-        <a href="#">Resume</a>
-        <a href="#">Portfolio</a>
-        <a href="#">Contact</a>
+  <header class="site-header" id="top">
+    <a class="logo" href="#home" aria-label="Uchesmartz home"><span class="logo-mark">U</span> Uchesmartz<span class="logo-dot">.</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+      <i class="bx bx-menu"></i>
+    </button>
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#resume">Resume</a>
+      <a class="nav-link" href="#credentials">Certification</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link nav-contact" href="#contact">Let's Talk <i class="bx bx-right-arrow-up"></i></a>
     </nav>
-</header>
+  </header>
 
-<!-- Bars background -->
-<div class="bars-box active">
-    <div class="bars" style="--i:6"></div>
-    <div class="bars" style="--i:5"></div>
-    <div class="bars" style="--i:4"></div>
-    <div class="bars" style="--i:3"></div>
-    <div class="bars" style="--i:2"></div>
-    <div class="bars" style="--i:1"></div>
-</div>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> CYBERSECURITY • NETWORKING • EDUCATION</p>
+        <h1>Securing systems.<br><span class="accent-text">Building knowledge.</span></h1>
+        <h2 class="role-line">I'm a <span class="typed-role" id="typed-role">Cybersecurity Professional</span><span class="type-cursor">|</span></h2>
+        <p class="hero-intro">I'm Uchenna Christopher — a cybersecurity and networking tutor with a practical focus on ethical hacking, defensive security, network analysis and helping people understand how to protect digital environments.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Work with me <i class="bx bx-right-arrow-alt"></i></a>
+          <a class="btn btn-outline" href="Cybersecurity Resume.pdf" download>Download CV <i class="bx bx-download"></i></a>
+        </div>
+        <div class="social-links" aria-label="Social profiles">
+          <a href="https://github.com/uchesmartz" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="https://linkedin.com/in/uchesmartz" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://x.com/uchesmartz" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bx bxl-twitter"></i></a>
+        </div>
+      </div>
 
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-frame">
+          <div class="portrait-inner">
+            <img src="home%20pics.png" alt="Portrait of Uchenna Christopher" onerror="this.style.display='none'; this.parentElement.classList.add('portrait-fallback');">
+            <div class="portrait-initials" aria-hidden="true">UC</div>
+          </div>
+        </div>
+        <div class="floating-card card-security"><i class="bx bx-shield-quarter"></i><span><strong>Security first</strong><small>Think • Test • Protect</small></span></div>
+        <div class="floating-card card-network"><i class="bx bx-network-chart"></i><span><strong>Knowledge sharing</strong><small>Learn by doing</small></span></div>
+        <div class="hero-code" aria-hidden="true"><span>01</span> identify() <b>→</b> protect()</div>
+      </div>
+    </section>
 
-    <!-- Home Section  -->
-<section class="home active">
-    <div class="home-detail">
-        <h1>Uchenna Christopher</h1>
-        <h2>I'm a 
-            <span style="--i:4" data-text="Coder">Coder</span>
-            <span style="--i:3" data-text="Cyber Security Analyst">Cyber Security Analyst</span>
-            <span style="--i:2" data-text="Designer">Designer</span>
-            <span style="--i:1" data-text="Visual Editor">Visual Editor</span>
-        </h2>
-        <p>Welcome to my digital space! I’m Uchenna Christopher, a passionate professional skilled in creating innovative solutions, securing digital landscapes, and crafting visually captivating designs. 
-            Whether it’s writing efficient code, protecting systems from vulnerabilities, or bringing creative visions to life, I thrive on turning ideas into impactful realities. 
-            Explore my world of creativity, technology, and security. Let's make something amazing together!</p>
-             <div class="btn-sci">
-                <a href="Cyber Resume 1.pdf" class="btn" download="Uchenna Christoper.pdf">Download CV</a>
-                <div class="sci">
-                    <a href="https://github.com/uchesmartz" target="_blank" rel="noopener noreferrer">
-                        <i class='bx bxl-github'></i>
-                    </a>
-                    <a href="https://linkedin.com/in/uchesmartz" target="_blank" rel="noopener noreferrer">
-                        <i class='bx bxl-linkedin'></i>
-                    </a>
-                    <a href="https://discord.com/users/925309845391945758" target="_blank" rel="noopener noreferrer">
-                        <i class='bx bxl-discord'></i>
-                    </a>
-                    <a href="https://x.com/uchesmartz" target="_blank" rel="noopener noreferrer">
-                        <i class='bx bxl-xing'></i>
-                    </a>
-                    <!-- For Facebook -->
-                    <a href="https://www.facebook.com/share/14Wrjcs9wN/" target="_blank" rel="noopener noreferrer">
-                         <i class='bx bxl-facebook'></i>
-</a>
-                </div>
+    <section class="trust-strip" aria-label="Areas of focus">
+      <span>ETHICAL HACKING</span><i></i><span>NETWORK SECURITY</span><i></i><span>THREAT ANALYSIS</span><i></i><span>CYBERSECURITY TRAINING</span>
+    </section>
+
+    <section class="section content-section" id="services">
+      <div class="section-heading reveal">
+        <p class="eyebrow">HOW I CAN HELP</p>
+        <h2>Services built around <span class="accent-text">security and skills.</span></h2>
+        <p>Practical security support and hands-on learning for individuals, teams and organisations.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="bx bx-shield-quarter"></i></div><span class="service-number">01</span>
+          <h3>Cybersecurity Services</h3>
+          <p>Security-focused guidance to help identify weaknesses, understand risks and improve the protection of systems and digital assets.</p>
+          <div class="tag-row"><span>Security reviews</span><span>Risk awareness</span></div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="bx bx-bug-alt"></i></div><span class="service-number">02</span>
+          <h3>Ethical Hacking</h3>
+          <p>Authorised security testing and practical vulnerability assessment to help organisations understand and remediate exposures.</p>
+          <div class="tag-row"><span>Web security</span><span>Reconnaissance</span></div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="bx bx-chalkboard"></i></div><span class="service-number">03</span>
+          <h3>Cybersecurity Training</h3>
+          <p>Beginner-friendly, practical instruction that turns complex cybersecurity concepts into understandable, hands-on skills.</p>
+          <div class="tag-row"><span>Hands-on labs</span><span>Security fundamentals</span></div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="bx bx-network-chart"></i></div><span class="service-number">04</span>
+          <h3>Networking & Network Security</h3>
+          <p>Networking fundamentals, configuration, troubleshooting and security concepts for more reliable and resilient networks.</p>
+          <div class="tag-row"><span>TCP/IP</span><span>Cisco Packet Tracer</span></div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="bx bx-search-alt"></i></div><span class="service-number">05</span>
+          <h3>Threat & Log Analysis</h3>
+          <p>Practical analysis of network traffic, system logs and security events to support threat investigation and incident response.</p>
+          <div class="tag-row"><span>Wireshark</span><span>Wazuh</span></div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"><i class="bx bx-data"></i></div><span class="service-number">06</span>
+          <h3>Digital Forensics</h3>
+          <p>Foundational forensic investigation practices, evidence awareness, file analysis and clear technical reporting.</p>
+          <div class="tag-row"><span>Evidence analysis</span><span>Technical reports</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section resume-section" id="resume">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY BACKGROUND</p>
+        <h2>Experience, learning <span class="accent-text">& capabilities.</span></h2>
+        <p>A focused overview of my professional journey and technical strengths.</p>
+      </div>
+      <div class="resume-layout">
+        <aside class="resume-sidebar reveal">
+          <div class="resume-intro">
+            <span class="mini-label">PROFILE</span>
+            <h3>Curious by nature.<br><span class="accent-text">Security-minded by practice.</span></h3>
+            <p>I combine practical cybersecurity learning with teaching experience. I enjoy breaking down technical topics, building lab environments and documenting what I learn.</p>
+          </div>
+          <div class="resume-tabs" role="tablist" aria-label="Resume categories">
+            <button class="resume-tab active" role="tab" aria-selected="true" aria-controls="experience-panel" data-panel="experience-panel"><i class="bx bx-briefcase"></i> Experience</button>
+            <button class="resume-tab" role="tab" aria-selected="false" aria-controls="education-panel" data-panel="education-panel"><i class="bx bx-graduation"></i> Education</button>
+            <button class="resume-tab" role="tab" aria-selected="false" aria-controls="skills-panel" data-panel="skills-panel"><i class="bx bx-code-alt"></i> Technical skills</button>
+            <button class="resume-tab" role="tab" aria-selected="false" aria-controls="profile-panel" data-panel="profile-panel"><i class="bx bx-user"></i> Profile</button>
+          </div>
+        </aside>
+
+        <div class="resume-content reveal">
+          <div class="resume-panel active" id="experience-panel" role="tabpanel">
+            <div class="panel-heading"><div><p class="eyebrow">CAREER JOURNEY</p><h3>Professional experience</h3></div><i class="bx bx-briefcase-alt-2"></i></div>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-date">2026 — Present</span>
+                <h4>Cybersecurity and Networking Tutor</h4>
+                <p class="timeline-place">Aptech Learning</p>
+                <p>Teach cybersecurity and networking concepts through structured explanations, practical demonstrations and guided lab activities.</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-date">2025</span>
+                <h4>Blue Team Intern</h4>
+                <p class="timeline-place">Hack Secure · Remote</p>
+                <p>Built practical exposure to defensive security workflows, log review and threat monitoring using tools including Splunk, Wireshark, Sysmon and Windows Event Logs.</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-date">2019 — 2020</span>
+                <h4>Bulk Teller</h4>
+                <p class="timeline-place">First City Monument Bank · Minna</p>
+                <p>Supported banking operations and cash-handling activities, developing attention to detail, accountability and customer-service skills.</p>
+              </article>
             </div>
-            
-    </div>
+          </div>
+
+          <div class="resume-panel" id="education-panel" role="tabpanel" hidden>
+            <div class="panel-heading"><div><p class="eyebrow">ACADEMIC & PROFESSIONAL LEARNING</p><h3>Education and training</h3></div><i class="bx bx-graduation"></i></div>
+            <div class="timeline">
+              <article class="timeline-item"><span class="timeline-date">2016 — 2021</span><h4>Diploma in Finance</h4><p class="timeline-place">Federal Polytechnic Bida</p><p>Academic foundation in finance, banking operations, accounting and related business principles.</p></article>
+              <article class="timeline-item"><span class="timeline-date">2025</span><h4>Networking Basics</h4><p class="timeline-place">Cisco</p><p>Covered networking fundamentals including network types, protocols, cabling, IP addressing and transport-layer concepts, with practical Packet Tracer activities.</p></article>
+              <article class="timeline-item"><span class="timeline-date">2024</span><h4>Introduction to Cybersecurity</h4><p class="timeline-place">Cisco</p><p>Studied cyber threats, vulnerabilities, defensive practices and cybersecurity career pathways.</p></article>
+              <article class="timeline-item"><span class="timeline-date">2024</span><h4>Endpoint Security</h4><p class="timeline-place">Cisco</p><p>Covered operating-system security, endpoint protection and network security fundamentals.</p></article>
+            </div>
+          </div>
+
+          <div class="resume-panel" id="skills-panel" role="tabpanel" hidden>
+            <div class="panel-heading"><div><p class="eyebrow">TOOLS & CAPABILITIES</p><h3>Technical skills</h3></div><i class="bx bx-terminal"></i></div>
+            <div class="skill-groups">
+              <div class="skill-group"><h4><i class="bx bx-shield-quarter"></i> Cybersecurity</h4><div class="skill-pills"><span>Ethical Hacking</span><span>Vulnerability Assessment</span><span>Threat Analysis</span><span>Incident Response Fundamentals</span><span>Security Policies</span></div></div>
+              <div class="skill-group"><h4><i class="bx bx-network-chart"></i> Networking & analysis</h4><div class="skill-pills"><span>TCP/IP</span><span>Network Troubleshooting</span><span>Nmap</span><span>Wireshark</span><span>Cisco Packet Tracer</span></div></div>
+              <div class="skill-group"><h4><i class="bx bx-desktop"></i> Platforms & tools</h4><div class="skill-pills"><span>Kali Linux</span><span>Wazuh</span><span>Splunk</span><span>Sysmon</span><span>VirtualBox</span><span>Windows</span><span>Linux</span></div></div>
+              <div class="skill-group"><h4><i class="bx bx-code-curly"></i> Technical foundations</h4><div class="skill-pills"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span><span>Git & GitHub</span></div></div>
+            </div>
+            <p class="skill-note">Skills represent areas of practical experience and ongoing development; proficiency varies by tool and task.</p>
+          </div>
+
+          <div class="resume-panel" id="profile-panel" role="tabpanel" hidden>
+            <div class="panel-heading"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h3>Professional profile</h3></div><i class="bx bx-user-circle"></i></div>
+            <p class="profile-copy">I'm Uchenna Christopher, a cybersecurity and networking tutor based in Abuja, Nigeria. My work and learning interests centre on ethical hacking, defensive security, network analysis and digital forensics. I value practical learning, clear documentation and making technical knowledge accessible to beginners.</p>
+            <div class="profile-facts">
+              <div><span>Location</span><strong>Abuja, Nigeria</strong></div>
+              <div><span>Current role</span><strong>Cybersecurity & Networking Tutor</strong></div>
+              <div><span>Focus</span><strong>Security · Ethical Hacking · Networking</strong></div>
+              <div><span>Availability</span><strong>Open to relevant opportunities</strong></div>
+              <div><span>Email</span><strong><a href="mailto:uchennachris.job@gmail.com">uchennachris.job@gmail.com</a></strong></div>
+              <div><span>LinkedIn</span><strong><a href="https://linkedin.com/in/uchesmartz" target="_blank" rel="noopener noreferrer">/in/uchesmartz</a></strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section credentials-section" id="credentials">
+  <div class="section-heading reveal">
+    <p class="eyebrow">PROFESSIONAL CREDENTIALS</p>
+    <h2>Certifications & <span class="accent-text">recognition.</span></h2>
+    <p>Professional credentials earned through cybersecurity and digital forensics training.</p>
+  </div>
+
+  <div class="credentials-list">
+    <article class="credential-card reveal">
+      <div class="credential-icon"><i class="bx bx-award" aria-hidden="true"></i></div>
+      <div class="credential-copy">
+        <span class="credential-label">CERTIFIED · 14 NOVEMBER 2026</span>
+        <h3>Certified in Ethical Hacking and Digital Forensics (CEHDF)</h3>
+        <p class="credential-issuer">International Cybersecurity and Digital Forensics Academy (ICDFA)</p>
+        <p class="credential-result">Graduated with Distinction</p>
+      </div>
+      <span class="credential-mark" aria-label="Distinction">DISTINCTION</span>
+    </article> <br>
+
+    <article class="credential-card reveal">
+      <div class="credential-icon"><i class="bx bx-award" aria-hidden="true"></i></div>
+      <div class="credential-copy">
+        <span class="credential-label">PROFESSIONAL CERTIFICATE</span>
+        <h3>Google Cybersecurity Professional Certificate</h3>
+        <p class="credential-issuer">Google (Coursera)</p>
+      </div>
+    </article> <br>
     
-    <div class="home-img">
-        <div class="img-box">
-            <div class="img-item">
-                <img src="home pics.png" alt="">
-            </div>
-        </div>
-
-    </div>
+    <article class="credential-card reveal">
+      <div class="credential-icon"><i class="bx bx-network-chart" aria-hidden="true"></i></div>
+      <div class="credential-copy">
+        <span class="credential-label">PATHWAY · 2025</span>
+        <h3>Cisco Cybersecurity Pathway</h3>
+        <p class="credential-issuer">Cisco Networking Academy</p>
+        <p class="credential-result">Introduction to Cybersecurity, Networking Essentials, Endpoint Security, Network Defense, Ethical Hacking, Cyber Threat Management, Networking Devices and Initial Configuration</p>
+      </div>
+    </article>
+  </div>
 </section>
 
-<!-- service section -->
- <section class="service">
-    <h2 class="heading">My <span>Services</span></h2>
-    <div class="services-container">
-        <div class="services-box">
-            <div class="icon">
-                <i class='bx bx-code-alt'></i>
-                <a href="#"><i class="bx bx-arrow-back"></i></a>
-            </div>
-            <h3>Web Development</h3>
-            <p>I craft responsive, high-performance websites tailored to meet your unique needs, blending creativity and functionality for a seamless user experience.</p>
+    <section class="section content-section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">PRACTICAL WORK</p>
+        <h2>Selected <span class="accent-text">cybersecurity projects.</span></h2>
+        <p>Hands-on labs and technical investigations that demonstrate how I approach security problems.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card reveal"><div class="project-top"><span class="project-icon"><i class="bx bx-radar"></i></span><span class="project-index">01 / SOC</span></div><h3>Wazuh SOC Monitoring Lab</h3><p>Configured and explored a Wazuh environment, connected monitored endpoints and investigated security events as part of SOC and threat-hunting exercises.</p><div class="project-tags"><span>Wazuh</span><span>SIEM</span><span>Log Analysis</span></div><a class="project-link" href="https://github.com/uchesmartz" target="_blank" rel="noopener noreferrer">Explore GitHub <i class="bx bx-right-arrow-up"></i></a></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-icon"><i class="bx bx-bug"></i></span><span class="project-index">02 / WEB SECURITY</span></div><h3>FAMJIS Bank Web Application Testing</h3><p>Performed authorised testing in a deliberately vulnerable training application, exploring IDOR, JWT manipulation, stored XSS and insecure file-upload behaviour.</p><div class="project-tags"><span>Burp Suite</span><span>JWT</span><span>OWASP</span></div><a class="project-link" href="https://github.com/uchesmartz" target="_blank" rel="noopener noreferrer">Explore GitHub <i class="bx bx-right-arrow-up"></i></a></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-icon"><i class="bx bx-network-chart"></i></span><span class="project-index">03 / NETWORK FORENSICS</span></div><h3>PCAP Traffic Investigation</h3><p>Analysed packet-capture evidence to identify suspicious HTTP activity, examine network indicators and document investigation findings.</p><div class="project-tags"><span>Wireshark</span><span>PCAP</span><span>Forensics</span></div><a class="project-link" href="https://github.com/uchesmartz" target="_blank" rel="noopener noreferrer">Explore GitHub <i class="bx bx-right-arrow-up"></i></a></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-icon"><i class="bx bx-code-alt"></i></span><span class="project-index">04 / MALWARE ANALYSIS</span></div><h3>Static Malware Analysis</h3><p>Examined sample metadata and PE characteristics in a controlled lab, documenting findings and applying YARA-based detection exercises.</p><div class="project-tags"><span>FLARE-VM</span><span>PE Analysis</span><span>YARA</span></div><a class="project-link" href="https://github.com/uchesmartz" target="_blank" rel="noopener noreferrer">Explore GitHub <i class="bx bx-right-arrow-up"></i></a></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-icon"><i class="bx bx-router"></i></span><span class="project-index">05 / NETWORKING</span></div><h3>Cisco Networking Practicals</h3><p>Built and configured network topologies in Packet Tracer, practising routing, VLANs and secure management-plane concepts.</p><div class="project-tags"><span>Packet Tracer</span><span>Routing</span><span>Network Security</span></div><a class="project-link" href="https://github.com/uchesmartz" target="_blank" rel="noopener noreferrer">Explore GitHub <i class="bx bx-right-arrow-up"></i></a></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-icon"><i class="bx bx-file-find"></i></span><span class="project-index">06 / THREAT ANALYSIS</span></div><h3>Cyber Threat Analysis</h3><p>Researched threats to transportation systems and developed a structured analysis of sector risks, threat scenarios and security considerations.</p><div class="project-tags"><span>Threat Intelligence</span><span>Risk Analysis</span><span>Research</span></div><a class="project-link" href="https://github.com/uchesmartz" target="_blank" rel="noopener noreferrer">Explore GitHub <i class="bx bx-right-arrow-up"></i></a></article>
+      </div>
+    
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Have a security challenge or a learning goal?</h2>
+          <p>Let's discuss cybersecurity support, ethical hacking within an authorised scope, networking, or practical training for your team.</p>
+          <a class="contact-method" href="mailto:uchennachris.job@gmail.com"><i class="bx bx-envelope"></i><span><small>EMAIL ME</small><strong>uchennachris.job@gmail.com</strong></span></a>
+          <a class="contact-method" href="https://linkedin.com/in/uchesmartz" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i><span><small>CONNECT ON LINKEDIN</small><strong>linkedin.com/in/uchesmartz</strong></span></a>
+          <div class="location-note"><i class="bx bx-map"></i> Abuja, Nigeria · Available for remote opportunities</div>
         </div>
-        
-        <div class="services-box">
-            <div class="icon">
-                <i class="bx bx-shield-alt-2"></i>
-                <a href="#"><i class="bx bx-arrow-back"></i></a>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/mdkakbna" method="POST">
+            <h3>Send a message<span class="accent-text">.</span></h3>
+            <p>Tell me a little about what you need.</p>
+            <div class="form-grid">
+              <label>Your name<input type="text" name="name" placeholder="Full name" maxlength="80" autocomplete="name" required></label>
+              <label>Email address<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+              <label class="full-field">What would you like help with?
+                <select name="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option>Cybersecurity services</option><option>Ethical hacking / security testing</option><option>Cybersecurity training</option><option>Networking / network security</option><option>Other enquiry</option>
+                </select>
+              </label>
+              <label class="full-field">Your message<textarea name="message" rows="5" maxlength="1500" placeholder="Share a few details..." required></textarea></label>
             </div>
-            <h3>Cybersecurity</h3>
-            <p>Protecting your digital assets with advanced security measures, ensuring confidentiality, integrity, and availability across your systems and networks.</p>
+            <button class="btn btn-primary submit-btn" type="submit">Send message <i class="bx bx-send"></i></button>
+            <!-- <p class="form-note">The form uses Formspree. If you change the form endpoint, update the action URL above.</p> -->
+          </form>
         </div>
-        
-        <div class="services-box">
-            <div class="icon">
-                <i class="bx bx-palette"></i>
-                <a href="#"><i class="bx bx-arrow-back"></i></a>
-            </div>
-            <h3>Graphic Design</h3>
-            <p>Transforming ideas into visually stunning designs, from branding and marketing materials to compelling digital graphics that captivate your audience.</p>
-        </div>
-        
-        
-        <div class="services-box">
-            <div class="icon">
-                <i class="bx bx-slideshow"></i>
-                <a href="#"><i class="bx bx-arrow-back"></i></a>
-            </div>
-            <h3>Video Editing</h3>
-            <p>Creating compelling videos that engage, inform, and inspire your audience, bringing stories to life through dynamic visual storytelling.</p>
-        </div>
-        
-        <div class="services-box">
-            <div class="icon">
-                <i class="bx bx-trending-up"></i>
-                <a href="#"><i class="bx bx-arrow-back"></i></a>
-            </div>
-            <h3>SEO</h3>
-            <p>Boost your online visibility with effective SEO strategies, driving organic traffic, improving search rankings, and enhancing brand presence.</p>
-        </div>
+      </div>
+    </section>
+  </main>
 
-        <div class="services-box">
-            <div class="icon">
-                <i class="bx bxs-paint"></i>
-                <a href="#"><i class="bx bx-arrow-back"></i></a>
-            </div>
-            <h3>UI/UX Design</h3>
-            <p>Designing intuitive, user-friendly interfaces that deliver exceptional experiences while enhancing the usability and accessibility of your digital products.</p>
-        </div>
-
-        
-    </div>
- </section>
-<br><br>
- <!-- Resume section -->
-<section class="resume">
-    <div class=".resume.container">
-        <div class="resume-box">
-            <h2>Why Hire Me</h2>
-            <p class="desc">With a proven track record in web development, cybersecurity, and creative design, I bring innovation, reliability, and expertise to every project. My commitment to delivering high-quality results ensures your success.</p>
-            <button class="resume-btn active">Experience</button>
-            <button class="resume-btn">Education</button>
-            <button class="resume-btn">Skills</button>
-            <button class="resume-btn">About Me</button>
-        </div>        
-
-        <div class="resume-box">
-            <div class="resume-detail experience active">
-                <h2 class="heading">My <span>Experience</span></h2>
-                <p class="desc">Over the years, I’ve gained valuable experience across various roles, honing my skills in technology, design, and innovation. Here’s a glimpse into my professional journey:</p>
-                <div class="resume-list">
-            
-                    <div class="resume-item">
-                        <p class="year">2024 - Present</p>
-                        <h3>Frontend Developer</h3>
-                        <p class="company">OPUS INC</p>
-                        <p>Specialized in creating responsive, user-friendly interfaces, ensuring seamless navigation and interaction for end-users.</p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p class="year">2023 - Present</p>
-                        <h3>Cybersecurity Analyst</h3>
-                        <p class="company">OPUS INC</p>
-                        <p>Implemented advanced security protocols, performed vulnerability assessments, and safeguarded systems against potential threats.</p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p class="year">2022 - 2023</p>
-                        <h3>WordPress Developer</h3>
-                        <p class="company">Digital Dynamics</p>
-                        <p>Built and customized WordPress themes and plugins, delivering high-performance websites for client-specific needs.</p>
-                    </div>
-                    
-            
-                    <div class="resume-item">
-                        <p class="year">2025</p>
-                        <h3>Blue Team Intern</h3>
-                        <p class="company">Hack Secure (Remote)</p>
-                        <p> Monitored threats with Splunk, analyzed logs, responded to attacks. Used Wireshark, Sysmon, Windows Event Logs.</p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p class="year">2020 - 2021</p>
-                        <h3>Graphic Designer</h3>
-                        <p class="company">Vsl Concepts</p>
-                        <p>Created captivating designs for branding, marketing campaigns, and digital media, showcasing a strong creative vision.</p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p class="year">2019 - 2020</p>
-                        <h3>Video Editor</h3>
-                        <p class="company">MediaVibe Productions</p>
-                        <p>Produced high-quality videos, incorporating dynamic visuals and sound design to tell compelling stories.</p>
-                    </div>
-            
-                </div>
-            </div>
-            
-
-            <div class="resume-detail education">
-                <h2 class="heading">My <span>Education</span></h2>
-                <p class="desc">My academic journey has equipped me with a strong foundation in technology, design, and finance, fostering skills essential for professional growth.</p>
-                <div class="resume-list">
-                    <div class="resume-item">
-                        <p class="year">2024</p>
-                        <h3>Programming Course</h3>
-                        <p class="company">OPUS INC</p>
-                        <p>Gained hands-on experience in coding, algorithms, and software development practices.</p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p class="year">2024</p>
-                        <h3>Web Development Course</h3>
-                        <p class="company">OPUS INC</p>
-                        <p>Mastered front-end and back-end development with modern web technologies.</p>
-                    </div>
-                    
-                    <div class="resume-item">
-                        <p class="year">2024</p>
-                        <h3>Cybersecurity Course</h3>
-                        <p class="company">OPUS INC</p>
-                        <p>Learned threat analysis, vulnerability assessment, and implementation of security protocols to safeguard digital systems.</p>
-                    </div>
-
-                    <div class="resume-item">
-                        <p class="year">2024</p>
-                        <h3>Intro to Cybersecurity</h3>
-                        <p class="company">Cisco</p>
-                        <p>Completed introductory course covering cyber threats, vulnerabilities, threat detection/defense, and cybersecurity career pathways.</p>
-                    </div>
-
-                    <div class="resume-item">
-                        <p class="year">2024</p>
-                        <h3>Enpoint Security</h3>
-                        <p class="company">Cisco</p>
-                        <p>Completed course covering network security basics, operating systems, and endpoint security fundamentals.</p>
-                    </div>
-
-                     <div class="resume-item">
-                        <p class="year">2025</p>
-                        <h3>Networking Basics</h3>
-                        <p class="company">Cisco</p>
-                        <p>Completed networking fundamentals: network types, protocols, cabling, IP addressing, transport layers, plus 13 hands-on Cisco Packet Tracer activities.</p>
-                    </div>
-                    
-
-                    <div class="resume-item">
-                        <p class="year">2025</p>
-                        <h3>Blue Team Intern</h3>
-                        <p class="company">Hack Secure (Remote)</p>
-                        <p> Monitored threats with Splunk, analyzed logs, responded to attacks. Used Wireshark, Sysmon, Windows Event Logs.</p>
-                    </div>
-
-            
-                    <div class="resume-item">
-                        <p class="year">2016 - 2021</p>
-                        <h3>Diploma in Finance</h3>
-                        <p class="company">Federal Polytechnic Bida</p>
-                        <p>Studied financial principles,  banking operations, regulations, accounting, and economic strategies.</p>
-                    </div>
-            
-            
-                    <div class="resume-item">
-                        <p class="year">2015 - 2016</p>
-                        <h3>Computer Education</h3>
-                        <p class="company">Brain Tech</p>
-                        <p>Learned essential computer skills, including MS Office, typing, and basic IT concepts.</p>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="resume-detail skills">
-                <h2 class="heading">My <span>Skills</span></h2>
-                <p class="desc">Over the years, I have developed a versatile skill set in web development, programming, and cybersecurity. These skills enable me to build robust solutions and contribute effectively to any team.</p>
-                <div class="resume-list">
-                    <div class="resume-item">
-                        <i class='bx bxl-html5'></i>
-                        <span>HTML5</span>
-                    </div>
-                    <div class="resume-item">
-                        <i class='bx bxl-css3'></i>
-                        <span>CSS3</span>
-                    </div>
-                    <div class="resume-item">
-                        <i class='bx bxl-javascript'></i>
-                        <span>JavaScript</span>
-                    </div>
-                    <div class="resume-item">
-                        <i class='bx bxl-react'></i>
-                        <span>React.js</span>
-                    </div>
-                    <div class="resume-item">
-                        <i class='bx bx-shield-alt'></i>
-                        <span>Cybersecurity</span>
-                    </div>
-                    <div class="resume-item">
-                        <i class='bx bxl-bootstrap'></i>
-                        <span>Bootstrap</span>
-                    </div>
-                    <div class="resume-item">
-                        <i class='bx bxl-python'></i>
-                        <span>Python</span>
-                    </div>
-                    <div class="resume-item">
-                        <i class='bx bx-data'></i>
-                        <span>SQL</span>
-                    </div>
-                    <div class="resume-item">
-                        <i class='bx bxl-tailwind-css'></i>
-                        <span>Tailwind CSS</span>
-                    </div>
-                    
-                    <div class="resume-item">
-                        <i class='bx bx-server'></i>
-                        <span>Server Management</span>
-                    </div>
-                </div>
-            </div>
-            
-
-            <div class="resume-detail about">
-                <h2 class="heading">About <span>Me</span></h2>
-                <p class="desc">I am Uchenna Christopher, a passionate and skilled professional with expertise in web development, cybersecurity, and creative design. With over 3 years of experience, I am dedicated to delivering innovative and impactful solutions for clients and organizations.</p>
-                <div class="resume-list">
-                    <div class="resume-item">
-                        <p>Name <span>Uchenna Christopher</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>Gender <span>Male</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>Nationality <span>Nigerian</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>City <span>Abuja</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>Experience <span>3+ Years</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>Full Time <span>Available</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>Freelance <span>Available</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>Phone <span>(+234) 9030131613</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>Language <span>English</span></p>
-                    </div>
-            
-                    <div class="resume-item">
-                        <p>Email<span>uchennachris.job@gmail.com</span></p>
-                    </div>
-                </div>
-            </div>            
-        </div>
-    </div>
-   
-</section>
-<!-- Portfolio section -->
-<section class="portfolio">
-    <h2 class="heading">Latest <span>Project</span></h2>
-    <div class="portfolio-container">
-        <div class="portfolio-box">
-            <div class="portfolio-detail active">
-                <p class="numb">01</p>
-                <h3>Frontend Project</h3>
-                <p>Developed a dynamic, responsive frontend with HTML, CSS, and JavaScript to enhance user experience and interactivity.</p>
-                 <div class="tech">
-                    <p>HTML5, CSS3, Javascript</p>
-                 </div>
-                 <div class="live-github">
-                    <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
-                    <a href="#"><i class='bx bxl-github'></i><span>Github Repository</span></a>
-                 </div>
-            </div>
-
-            <div class="portfolio-detail">
-                <p class="numb">02</p>
-                <h3>Fullstack Application</h3>
-                <p>Built a complete web application with React.js for the frontend and Python for backend APIs, integrated with a database.</p>
-                 <div class="tech">
-                    <p>React.js, Javascript, Python</p>
-                 </div>
-                 <div class="live-github">
-                    <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
-                    <a href="#"><i class='bx bxl-github'></i><span>Github Repository</span></a>
-                 </div>
-            </div>
-
-            <div class="portfolio-detail">
-                <p class="numb">03</p>
-                <h3>Responsive Portfolio Site</h3>
-                <p>Created a visually appealing, responsive portfolio website using HTML, CSS, JavaScript, and Bootstrap, highlighting my skills and projects.</p>
-                 <div class="tech">
-                    <p>HTML5, CSS3, Javascript, Bootstrap</p>
-                 </div>
-                 <div class="live-github">
-                    <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
-                    <a href="#"><i class='bx bxl-github'></i><span>Github Repository</span></a>
-                 </div>
-            </div>
-
-            <div class="portfolio-detail">
-                <p class="numb">04</p>
-                <h3>React.js Web Application</h3>
-                <p>Developed a user-friendly web application with React.js, incorporating state management and API integration for dynamic content.</p>
-                 <div class="tech">
-                    <p>HTML5, CSS3, Javascript, React.js</p>
-                 </div>
-                 <div class="live-github">
-                    <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
-                    <a href="#"><i class='bx bxl-github'></i><span>Github Repository</span></a>
-                 </div>
-            </div>
-
-            <div class="portfolio-detail">
-                <p class="numb">05</p>
-                <h3>Interactive Website</h3>
-                <p>Created an interactive website with HTML5, CSS3, and JavaScript, featuring animations and engaging elements for a better user experience.</p>
-                 <div class="tech">
-                    <p>HTML5, CSS3, Javascript</p>
-                 </div>
-                 <div class="live-github">
-                    <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
-                    <a href="#"><i class='bx bxl-github'></i><span>Github Repository</span></a>
-                 </div>
-            </div>
-
-            <div class="portfolio-detail">
-                <p class="numb">06</p>
-                <h3>Fullstack E-commerce</h3>
-                <p>Developed a fullstack e-commerce platform using React.js for the frontend and Node.js for the backend, including payment gateway integration.</p>
-                 <div class="tech">
-                    <p>HTML5, CSS3, Javascript, React.js</p>
-                 </div>
-                 <div class="live-github">
-                    <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
-                    <a href="#"><i class='bx bxl-github'></i><span>Github Repository</span></a>
-                 </div>
-            </div>
-
-             <!-- check for correction -->
-            <div class="portfolio-detail">
-                <p class="numb">07</p>
-                <h3>Cybersecurity Threat Detection System</h3>
-                <p>Developed a security system for detecting and mitigating cyber threats using machine learning algorithms to analyze network traffic and identify potential intrusions.</p>
-                <div class="tech">
-                    <p>Python, Machine Learning, Network Security</p>
-                </div>
-                <div class="live-github">
-                    <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
-                    <a href="#"><i class='bx bxl-github'></i><span>Github Repository</span></a>
-                </div>
-            </div>
-            
-        </div>
-
-        <div class="portfolio-box">
-            <div class="portfolio-carousel">
-                <div class="img-slide">
-                    <div class="img-item">
-                        <img src="portfolio1.jpg" alt="">
-                    </div>
-
-                    <div class="img-item">
-                        <img src="portfolio2.jpg" alt="">
-                    </div>
-
-                    <div class="img-item">
-                        <img src="portfolio3.jpg" alt="">
-                    </div>
-
-                    <div class="img-item">
-                        <img src="portfolio4.jpg" alt="">
-                    </div>
-
-                    <div class="img-item">
-                        <img src="portfolio5.jpg" alt="">
-                    </div>
-
-                    <div class="img-item">
-                        <img src="portfolio6.jpg" alt="">
-                    </div>
-
-                    <!-- check for correction -->
-                    <div class="img-item">
-                        <img src="portfolio7.jpg" alt="">
-                    </div>
-                </div>
-            </div>
-            <div class="navigation">
-                <button class="arrow-left disabled"><i class='bx bx-chevron-left'></i></button>
-                <button class="arrow-right"><i class='bx bx-chevron-right'></i></button>
-            </div>
-        </div>
-    </div>
-
-</section>
-<br>
-<!-- Contact Section -->
- <section class="contact">
-    <div class="contact-container">
-        <div class="contact-box">
-            <h2>Let's Work Together</h2>
-            <p class="desc">I'm passionate about creating innovative solutions that help businesses grow. Whether you need to enhance your online presence, improve user experience, or secure your digital assets, let's collaborate to bring your ideas to life
-            </p>
-             <div class="contact-detail">
-                <i class='bx bxs-phone'></i>
-                <div class="detail">
-                    <p>Phone</p>
-                    <p>(+234) 9030131613</p>
-                </div>
-             </div><br>
-             <div class="contact-detail">
-                <i class='bx bxs-envelope'></i>
-                <div class="detail">
-                    <p>Email</p>
-                    <p>uchennachris.job@gmail.com</p>
-                </div>
-             </div><br>
-             <div class="contact-detail">
-                <i class='bx bxs-map'></i>
-                <div class="detail">
-                    <p>Address</p>
-                    <p>Abuja, Nigeria.</p>
-                </div>
-             </div>
-        </div>
-
-        <div class="contact-box">
-            <!-- The form action You can use serverless services 
-             like Formspree, EmailJS, or Google Forms. These services handle the backend for you. -->
-            <form action="https://formspree.io/f/mdkakbna" method="POST">
-                <h2 class="heading">Contact <span>Me!</span></h2>
-                <div class="field-box">
-                    <!-- Include the 'name' attribute for all inputs -->
-                    <input type="text" name="name" placeholder="Your Name" maxlength="50" required>
-                    <input type="email" name="email" placeholder="Your Email" required>
-                    <input type="text" name="phone" placeholder="Phone" maxlength="15" required>
-                    <textarea name="message" placeholder="Your Message" maxlength="500" required></textarea>
-                </div>
-                <button type="submit" class="btn">Send Message</button>
-            </form>
-        </div>
-    </div>
- </section>
- 
-    <script src="script.js"></script>
+  <footer class="footer">
+    <a class="logo" href="#home"><span class="logo-mark">U</span> Uchesmartz<span class="logo-dot">.</span></a>
+    <p>© <span id="year"></span> Uchenna Christopher. Built with purpose and a security-first mindset.</p>
+    <a class="back-top" href="#home" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -1,162 +1,147 @@
-const navLinks = document.querySelectorAll('header nav a');
-const logoLink = document.querySelector('.logo');
-const sections = document.querySelectorAll('section');
-const menuIcon = document.querySelector('#menu-icon');
-const navbar = document.querySelector('header nav');
+document.addEventListener("DOMContentLoaded", () => {
+  const menuToggle = document.getElementById("menu-toggle");
+  const nav = document.getElementById("primary-nav");
+  const navLinks = document.querySelectorAll(".nav-link");
+  const sections = document.querySelectorAll("main section[id]");
+  const year = document.getElementById("year");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-menuIcon.addEventListener('click', () => {
-    menuIcon.classList.toggle('bx-x');
-    navbar.classList.toggle('active');
-});
+  if (year) year.textContent = new Date().getFullYear();
 
-const activePage = () => {
-    const header = document.querySelector('header');
-    const barsBox = document.querySelector('.bars-box');
+  // Mobile navigation: keep the button state and menu state in sync.
+  const closeMenu = () => {
+    if (!nav || !menuToggle) return;
+    nav.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+    menuToggle.innerHTML = '<i class="bx bx-menu" aria-hidden="true"></i>';
+  };
 
-    header.classList.remove('active');
-    setTimeout(() =>{
-        header.classList.add('active');
-    }, 1100);
-
-    navLinks.forEach(link => {
-        link.classList.remove('active');
+  if (menuToggle && nav) {
+    menuToggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      menuToggle.innerHTML = isOpen
+        ? '<i class="bx bx-x" aria-hidden="true"></i>'
+        : '<i class="bx bx-menu" aria-hidden="true"></i>';
     });
 
-    barsBox.classList.remove('active');
-    setTimeout(() =>{
-        barsBox.classList.add('active');
-    }, 1100);
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeMenu();
+    });
+  }
 
-    sections.forEach(section => {
-        section.classList.remove('active');
+  navLinks.forEach(link => link.addEventListener("click", closeMenu));
+
+  // Highlight the section currently occupying the main viewing area.
+  if ("IntersectionObserver" in window) {
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(link => {
+          link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+        });
+      });
+    }, { rootMargin: "-35% 0px -55% 0px", threshold: 0 });
+    sections.forEach(section => sectionObserver.observe(section));
+  }
+
+  // Type the rotating role labels. Reduced-motion users receive a static label.
+  const roleElement = document.getElementById("typed-role");
+  const roles = [
+    "Cybersecurity Professional",
+    "Ethical Hacking Practitioner",
+    "Network Security Specialist",
+    "Cybersecurity Tutor"
+  ];
+  let roleIndex = 0;
+  let charIndex = 0;
+  let deleting = false;
+
+  const typeRole = () => {
+    if (!roleElement || document.hidden) {
+      window.setTimeout(typeRole, 500);
+      return;
+    }
+
+    const currentRole = roles[roleIndex];
+    roleElement.textContent = currentRole.substring(0, charIndex);
+
+    if (!deleting && charIndex < currentRole.length) {
+      charIndex += 1;
+      window.setTimeout(typeRole, 75);
+    } else if (deleting && charIndex > 0) {
+      charIndex -= 1;
+      window.setTimeout(typeRole, 38);
+    } else {
+      deleting = !deleting;
+      if (!deleting) roleIndex = (roleIndex + 1) % roles.length;
+      window.setTimeout(typeRole, deleting ? 1500 : 350);
+    }
+  };
+
+  if (roleElement) {
+    if (reduceMotion) {
+      roleElement.textContent = roles[0];
+    } else {
+      typeRole();
+    }
+  }
+
+  // Resume tabs, including keyboard navigation for accessible tab interaction.
+  const tabs = Array.from(document.querySelectorAll(".resume-tab"));
+  const panels = Array.from(document.querySelectorAll(".resume-panel"));
+
+  const activateTab = tab => {
+    const targetId = tab.dataset.panel;
+    if (!targetId) return;
+
+    tabs.forEach(item => {
+      const active = item === tab;
+      item.classList.toggle("active", active);
+      item.setAttribute("aria-selected", String(active));
+      item.tabIndex = active ? 0 : -1;
     });
 
-    menuIcon.classList.remove('bx-x');
-    navbar.classList.remove('active');
-}
+    panels.forEach(panel => {
+      const active = panel.id === targetId;
+      panel.hidden = !active;
+      panel.classList.toggle("active", active);
+    });
+  };
 
-navLinks.forEach((link, idx) => {
-    link.addEventListener('click', () => {
-        if (!link.classList.contains('active')) {
-            activePage();
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => activateTab(tab));
+    tab.addEventListener("keydown", event => {
+      let nextIndex = index;
+      if (event.key === "ArrowDown" || event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+      else if (event.key === "ArrowUp" || event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+      else if (event.key === "Home") nextIndex = 0;
+      else if (event.key === "End") nextIndex = tabs.length - 1;
+      else return;
+
+      event.preventDefault();
+      tabs[nextIndex].focus();
+      activateTab(tabs[nextIndex]);
+    });
+  });
+
+  // Reveal content as it enters the viewport; show everything if unsupported/reduced motion.
+  const revealItems = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduceMotion) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
         }
-        link.classList.add('active');
+      });
+    }, { threshold: 0.12 });
+    revealItems.forEach(item => revealObserver.observe(item));
+  } else {
+    revealItems.forEach(item => item.classList.add("visible"));
+  }
 
-        setTimeout(() => {
-            sections[idx].classList.add('active');
-        }, 1100);
-    });
+  // The contact form intentionally uses its native POST to the configured Formspree endpoint.
 });
-
-logoLink.addEventListener('click', () => {
-    if (!navLinks[0].classList.contains('active')) {
-        activePage();
-
-        navLinks[0].classList.add('active');
-
-        setTimeout(() => {
-            sections[0].classList.add('active');
-        }, 1100);
-    }
-});
-
-
-const resumeBtns = document.querySelectorAll('.resume-btn');
-
-resumeBtns.forEach((btn, idx) => {
-    btn.addEventListener('click', () => {
-        const resumeDetails = document.querySelectorAll('.resume-detail');
-
-        // Remove 'active' class from all buttons
-        resumeBtns.forEach(btn => {
-            btn.classList.remove('active');
-        });
-        // Add 'active' class to the clicked button
-        btn.classList.add('active');
-
-        // Remove 'active' class from all resume details
-        resumeDetails.forEach(detail => {
-            detail.classList.remove('active');
-        });
-        // Add 'active' class to the corresponding resume detail
-        resumeDetails[idx].classList.add('active');
-    });
-});
-
-const arrowRight = document.querySelector('.portfolio-box .navigation .arrow-right');
-const arrowLeft = document.querySelector('.portfolio-box .navigation .arrow-left');
-
-let index = 0;
-
-const activePortfolio = () => {
-    const imgSlide = document.querySelector('.portfolio-carousel .img-slide');
-    const portfolioDetails = document.querySelectorAll('.portfolio-detail')
-
-    imgSlide.style.transform = `translateX(calc(${index * -100}% - ${index * 2}rem))`;
-    portfolioDetails.forEach(detail => {
-        detail.classList.remove('active');
-    });
-    portfolioDetails[index].classList.add('active');
-}
-
-arrowRight.addEventListener('click', () => {
-    if (index < 5) {
-        index++;
-        arrowLeft.classList.remove('disabled');
-    } 
-    else  {index = 6;
-        
-    arrowRight.classList.add('disabled');
-    }
-
-    activePortfolio();
-})
-
-arrowLeft.addEventListener('click', () => {
-    if (index > 1) {
-        index--;
-        arrowRight.classList.remove('disabled');
-    } 
-    else  {index = 0;
-        arrowLeft.classList.add('disabled');
-    }
-
-    activePortfolio();
-});
-
-document.getElementById("contactForm").addEventListener("submit", async function (event) {
-    event.preventDefault(); // Prevent the default form submission
-
-    // Collect form data
-    const form = event.target;
-    const formData = new FormData(form);
-
-    // Convert FormData to a JSON object
-    const jsonData = {};
-    formData.forEach((value, key) => {
-        jsonData[key] = value;
-    });
-
-    try {
-        // Send JSON data to Formspree
-        const response = await fetch(form.action, {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json", // Inform Formspree about JSON format
-            },
-            body: JSON.stringify(jsonData),
-        });
-
-        if (response.ok) {
-            alert("Message sent successfully!");
-            form.reset(); // Clear the form
-        } else {
-            const errorData = await response.json();
-            alert("Failed to send message: " + errorData.error || "Unknown error.");
-        }
-    } catch (error) {
-        console.error("Error submitting form:", error);
-        alert("An error occurred. Please try again later.");
-    }
-});
-
